@@ -7,6 +7,11 @@
 
 ---
 
+## 📺 Démonstration
+![AI Demo](./resultat.gif)
+
+---
+
 ## 🎯 Problème & Solution
 
 **🚨 Turnover = 6 mois de salaire perdu par employé**  
@@ -156,6 +161,6 @@ PME Tunisiennes 🇹🇳
 
 ---
 
-## 👨‍💻 Auteur
-
+## 👤 Auteur
 **Samah SAIDI**  
+📧 Email : [samah.saidi@polytechnicien.tn](mailto:samah.saidi@polytechnicien.tn)
